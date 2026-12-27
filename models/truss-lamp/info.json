@@ -1,0 +1,9 @@
+{
+  "name": "Truss lamp",
+  "about": "A 12 stud truss with a lamp that slowly fades through four colors.",
+  "setup": "Drag model.rbxm into Studio and move it where you want.\nPress Play to see the colors change.\nYour own colors go into the script ColorFade.",
+  "credits": "",
+  "version": "1.0",
+  "category": "lights",
+  "license": "MIT"
+}
