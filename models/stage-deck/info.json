@@ -1,0 +1,9 @@
+{
+  "name": "Stage deck",
+  "about": "A small stage, 20 by 14 studs, with legs and steps.",
+  "setup": "Drag it into Workspace. Put two next to each other for a bigger stage, the steps are their own model and can be moved.",
+  "credits": "",
+  "version": "1.0",
+  "category": "stages",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Truss tower",
+  "about": "A standing truss tower, 18 studs high, with a heavy base plate.",
+  "setup": "Drag it into Workspace and stand it on the floor. Put lamps or a box truss on top.",
+  "credits": "",
+  "version": "1.0",
+  "category": "trusses",
+  "license": "MIT"
+}

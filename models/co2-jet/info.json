@@ -1,0 +1,9 @@
+{
+  "name": "CO2 jet",
+  "about": "A CO2 jet for the front of the stage. Fires a short burst every few seconds.",
+  "setup": "Drag it into Workspace. How long and how often it fires is at the top of the script Burst.",
+  "credits": "",
+  "version": "1.0",
+  "category": "pyro",
+  "license": "MIT"
+}

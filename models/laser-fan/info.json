@@ -1,0 +1,9 @@
+{
+  "name": "Laser fan",
+  "about": "A laser box with nine beams that open and close like a fan.",
+  "setup": "Drag it into Workspace. Beam length, speed and width of the fan are at the top of the script Fan.",
+  "credits": "",
+  "version": "1.0",
+  "category": "lasers",
+  "license": "MIT"
+}

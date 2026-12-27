@@ -1,0 +1,9 @@
+{
+  "name": "Box truss",
+  "about": "A straight 16 stud square truss. Put several in a row for longer ones.",
+  "setup": "Drag it into Workspace. To make it longer, copy it and move the copy 16 studs along.",
+  "credits": "",
+  "version": "1.0",
+  "category": "trusses",
+  "license": "MIT"
+}

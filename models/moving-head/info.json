@@ -1,0 +1,9 @@
+{
+  "name": "Moving head",
+  "about": "A moving head that slowly tilts up and down.",
+  "setup": "Drag it into Workspace. It moves as soon as you press Play. Speed and angle are at the top of the script Sweep.",
+  "credits": "",
+  "version": "1.0",
+  "category": "lights",
+  "license": "MIT"
+}

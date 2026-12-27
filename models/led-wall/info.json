@@ -1,0 +1,9 @@
+{
+  "name": "LED wall",
+  "about": "An LED wall made of 60 tiles, with a slow color wave.",
+  "setup": "Drag it into Workspace and stand it behind the DJ. Colors and speed are at the top of the script Picture.",
+  "credits": "",
+  "version": "1.0",
+  "category": "screens",
+  "license": "MIT"
+}

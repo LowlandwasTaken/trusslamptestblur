@@ -1,0 +1,9 @@
+{
+  "name": "LED bar",
+  "about": "A 12 stud LED bar with a color wave running through it.",
+  "setup": "Drag it into Workspace. Colors and speed are at the top of the script Wave.",
+  "credits": "",
+  "version": "1.0",
+  "category": "lights",
+  "license": "MIT"
+}

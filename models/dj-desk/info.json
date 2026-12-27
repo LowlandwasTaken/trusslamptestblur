@@ -1,0 +1,9 @@
+{
+  "name": "DJ desk",
+  "about": "A DJ desk with two decks, a mixer and a glowing front.",
+  "setup": "Drag it into Workspace. The front strip is the part called Glow, change its Color to match your show.",
+  "credits": "",
+  "version": "1.0",
+  "category": "dj-gear",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Blinder",
+  "about": "An eight cell blinder with warm light that flashes to the beat.",
+  "setup": "Drag it into Workspace and turn it towards the crowd. Set your BPM at the top of the script Flash.",
+  "credits": "",
+  "version": "1.0",
+  "category": "lights",
+  "license": "MIT"
+}
